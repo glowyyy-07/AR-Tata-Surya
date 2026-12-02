@@ -93,7 +93,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotasiMatahari
   kecepatanPutar: 15
-  sumbu: {x: 0, y: 1, z: 0}
+  sumbu: {x: 0, y: -1, z: 0}
 --- !u!1 &6899063335342271716
 GameObject:
   m_ObjectHideFlags: 0
