@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 0
-    path: Assets/_Project/Scenes/02_AR.unity
+    path: Assets/_Project/Scenes/cobacoba.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
     path: Assets/_Project/Scenes/00_Splash.unity
@@ -14,5 +14,14 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/01_MainMenu.unity
     guid: 8d764199850cf8042aa7aeab3860b67f
+  - enabled: 1
+    path: Assets/_Project/Scenes/02_AR.unity
+    guid: eee5608e9fe96cc4885f4755036a6804
+  - enabled: 1
+    path: Assets/_Project/Scenes/03_Panduan.unity
+    guid: 4c4fe5feca9d3844181d36057fe59f64
+  - enabled: 1
+    path: Assets/_Project/Scenes/04_Tentang.unity
+    guid: 0b72a2fb9cb0adb4393919df268fc6a7
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
