@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="04_Bumi" size="0.100000 0.125000" />
+    <ImageTarget name="03_Venus" size="0.100000 0.125000" />
+    <ImageTarget name="02_Merkurius" size="0.100000 0.125000" />
+    <ImageTarget name="01_matahari" size="0.100000 0.125000" />
+  </Tracking>
+</QCARConfig>
