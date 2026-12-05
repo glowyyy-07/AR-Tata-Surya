@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68e01b2c7afccd14bbf2df4c08efe018, type: 3}
+  m_Name: BodyData_Saturnus
+  m_EditorClassIdentifier: Assembly-CSharp::BodyData
+  namaBenda: Saturnus
+  deskripsiSingkat: Planet terbesar kedua di Tata Surya yang terkenal dengan sistem cincin es dan batuannya
+  data1: 116.460 km
+  data2: 1,43 miliar km
+  data3: 146 satelit
+  klipNarasi: {fileID: 0}
