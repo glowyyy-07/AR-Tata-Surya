@@ -35,7 +35,7 @@ public class MarkerHandler : MonoBehaviour
     {
         if (uiManager != null)
         {
-            uiManager.SembunyikanInfoPlanet();
+            uiManager.SembunyikanInfoPlanet(modelPlanet);
         }
     }
 }
