@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: BodyData_Uranus
   m_EditorClassIdentifier: Assembly-CSharp::BodyData
   namaBenda: Uranus
-  deskripsiSingkat: Raksasa es berwarna biru kehijauan yang berotasi miring hingga hampir sejajar dengan orbitnya
+  deskripsiSingkat: Planet es biru yang berputar menyamping seperti bola menggelinding
   data1: 50.724 km
-  data2: 2,87 miliar km
+  data2: 2,9 miliar km
   data3: 28 satelit
-  klipNarasi: {fileID: 0}
+  klipNarasi: {fileID: 8300000, guid: 392c7902681c51e47b81f16be92b691f, type: 3}

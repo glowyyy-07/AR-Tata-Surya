@@ -22,7 +22,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 584841134020345258, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.656059
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 584841134020345258, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
       propertyPath: m_LocalRotation.x
@@ -34,7 +34,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 584841134020345258, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.75470966
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 584841134020345258, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -46,12 +46,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 584841134020345258, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 98
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6629042860465058149, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
       propertyPath: data
       value: 
       objectReference: {fileID: 11400000, guid: d083018074f89c442b3eff031b7c0a6a, type: 2}
+    - target: {fileID: 7058171293291396327, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.656059
+      objectReference: {fileID: 0}
+    - target: {fileID: 7058171293291396327, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.75470966
+      objectReference: {fileID: 0}
+    - target: {fileID: 7058171293291396327, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 98
+      objectReference: {fileID: 0}
     - target: {fileID: 7522240680596021485, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

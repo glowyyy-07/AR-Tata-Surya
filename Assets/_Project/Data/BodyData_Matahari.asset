@@ -17,4 +17,4 @@ MonoBehaviour:
   data1: 1.392.700 km
   data2: 0 km (Pusat)
   data3: 8 planet
-  klipNarasi: {fileID: 0}
+  klipNarasi: {fileID: 8300000, guid: e4419b76d9c6aa048b38567b56fdfbf8, type: 3}
