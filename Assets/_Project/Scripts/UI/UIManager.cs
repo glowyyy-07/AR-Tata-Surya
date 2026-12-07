@@ -43,6 +43,15 @@ public class UIManager : MonoBehaviour
         currentPlanetModel = planetModel;
         isPaused = false;
 
+        if (currentPlanetModel != null)
+        {
+            TouchRotatePlanet[] touchRotators = currentPlanetModel.GetComponentsInChildren<TouchRotatePlanet>(true);
+            foreach (TouchRotatePlanet t in touchRotators)
+            {
+                t.SetStatusJeda(false);
+            }
+        }
+
         if (audioSource != null && audioSource.isPlaying)
         {
             audioSource.Stop();
@@ -85,6 +94,12 @@ public class UIManager : MonoBehaviour
             foreach (Rotator r in rotators)
             {
                 r.enabled = !isPaused;
+            }
+
+            TouchRotatePlanet[] touchRotators = currentPlanetModel.GetComponentsInChildren<TouchRotatePlanet>(true);
+            foreach (TouchRotatePlanet t in touchRotators)
+            {
+                t.SetStatusJeda(isPaused);
             }
         }
     }
