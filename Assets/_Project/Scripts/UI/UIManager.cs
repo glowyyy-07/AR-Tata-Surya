@@ -45,6 +45,14 @@ public class UIManager : MonoBehaviour
 
         if (currentPlanetModel != null)
         {
+            // Pastikan rotasi otomatis menyala saat marker baru terdeteksi
+            Rotator[] rotators = currentPlanetModel.GetComponentsInChildren<Rotator>(true);
+            foreach (Rotator r in rotators)
+            {
+                r.enabled = true;
+            }
+
+            // Pastikan mode geser mati saat marker baru terdeteksi
             TouchRotatePlanet[] touchRotators = currentPlanetModel.GetComponentsInChildren<TouchRotatePlanet>(true);
             foreach (TouchRotatePlanet t in touchRotators)
             {
@@ -58,8 +66,14 @@ public class UIManager : MonoBehaviour
         }
     }
 
-    public void SembunyikanInfoPlanet()
+    public void SembunyikanInfoPlanet(Transform planetYangHilang = null)
     {
+        // Cegah marker lama menutup panel jika kamera sudah pindah ke marker baru
+        if (planetYangHilang != null && currentPlanetModel != planetYangHilang)
+        {
+            return;
+        }
+
         panelScan.SetActive(true);
         panelDetected.SetActive(false);
 
