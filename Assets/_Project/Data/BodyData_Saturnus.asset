@@ -17,4 +17,4 @@ MonoBehaviour:
   data1: 116.460 km
   data2: 1,43 miliar km
   data3: 146 satelit
-  klipNarasi: {fileID: 0}
+  klipNarasi: {fileID: 8300000, guid: ddf36375d97a7c2449288a7f6f138901, type: 3}

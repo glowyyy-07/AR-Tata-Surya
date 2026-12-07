@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: BodyData_Merkurius
   m_EditorClassIdentifier: Assembly-CSharp::BodyData
   namaBenda: Merkurius
-  deskripsiSingkat: Planet terkecil dan terdekat dari Matahari.
+  deskripsiSingkat: Planet terkecil dan terdekat dari Matahari
   data1: 4.879 km
   data2: 57,9 juta km
   data3: 0 satelit
-  klipNarasi: {fileID: 0}
+  klipNarasi: {fileID: 8300000, guid: fbb499adb89353c46a68c8eea3b4ce05, type: 3}

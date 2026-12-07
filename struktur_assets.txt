@@ -1,0 +1,694 @@
+Folder PATH listing for volume New Volume
+Volume serial number is 3869-21FC
+D:\UNSRAT\SEM 5\AR VR\ROOT_PROJECT_UNITY\ASSETS
+|   Editor.meta
+|   InputSystem_Actions.inputactions
+|   InputSystem_Actions.inputactions.meta
+|   Readme.asset
+|   Readme.asset.meta
+|   Resources.meta
+|   Settings.meta
+|   StreamingAssets.meta
+|   TextMesh Pro.meta
+|   _Project.meta
+|   
++---Editor
+|   |   CreateProjectFolders.cs
+|   |   CreateProjectFolders.cs.meta
+|   |   Migration.meta
+|   |   Vuforia.meta
+|   |   
+|   +---Migration
+|   |       AddVuforiaEnginePackage.cs
+|   |       AddVuforiaEnginePackage.cs.meta
+|   |       com.ptc.vuforia.engine-11.4.4.tgz
+|   |       com.ptc.vuforia.engine-11.4.4.tgz.meta
+|   |       
+|   \---Vuforia
+|       |   ImageTargetTextures.meta
+|       |   
+|       \---ImageTargetTextures
+|           |   TataSurya.meta
+|           |   
+|           \---TataSurya
+|                   01_matahari_scaled.jpg
+|                   01_matahari_scaled.jpg.meta
+|                   02_Merkurius_scaled.jpg
+|                   02_Merkurius_scaled.jpg.meta
+|                   03_Venus_scaled.jpg
+|                   03_Venus_scaled.jpg.meta
+|                   04_Bumi_scaled.jpg
+|                   04_Bumi_scaled.jpg.meta
+|                   
++---Resources
+|       VuforiaConfiguration.asset
+|       VuforiaConfiguration.asset.meta
+|       
++---Settings
+|   |   Build Profiles.meta
+|   |   DefaultVolumeProfile.asset
+|   |   DefaultVolumeProfile.asset.meta
+|   |   Mobile_Renderer.asset
+|   |   Mobile_Renderer.asset.meta
+|   |   Mobile_RPAsset.asset
+|   |   Mobile_RPAsset.asset.meta
+|   |   PC_Renderer.asset
+|   |   PC_Renderer.asset.meta
+|   |   PC_RPAsset.asset
+|   |   PC_RPAsset.asset.meta
+|   |   SampleSceneProfile.asset
+|   |   SampleSceneProfile.asset.meta
+|   |   UniversalRenderPipelineGlobalSettings.asset
+|   |   UniversalRenderPipelineGlobalSettings.asset.meta
+|   |   
+|   \---Build Profiles
+|           Android™.asset
+|           Android™.asset.meta
+|           
++---StreamingAssets
+|   |   Vuforia.meta
+|   |   
+|   \---Vuforia
+|           TataSurya.dat
+|           TataSurya.dat.meta
+|           TataSurya.xml
+|           TataSurya.xml.meta
+|           
++---TextMesh Pro
+|   |   Examples & Extras.meta
+|   |   Fonts.meta
+|   |   Resources.meta
+|   |   Shaders.meta
+|   |   
+|   +---Examples & Extras
+|   |   |   Fonts.meta
+|   |   |   Materials.meta
+|   |   |   Prefabs.meta
+|   |   |   Resources.meta
+|   |   |   Scenes.meta
+|   |   |   Scripts.meta
+|   |   |   Sprites.meta
+|   |   |   Textures.meta
+|   |   |   
+|   |   +---Fonts
+|   |   |       Anton OFL.txt
+|   |   |       Anton OFL.txt.meta
+|   |   |       Anton.ttf
+|   |   |       Anton.ttf.meta
+|   |   |       Bangers - OFL.txt
+|   |   |       Bangers - OFL.txt.meta
+|   |   |       Bangers.ttf
+|   |   |       Bangers.ttf.meta
+|   |   |       Electronic Highway Sign.TTF
+|   |   |       Electronic Highway Sign.TTF.meta
+|   |   |       Oswald-Bold - OFL.txt
+|   |   |       Oswald-Bold - OFL.txt.meta
+|   |   |       Oswald-Bold.ttf
+|   |   |       Oswald-Bold.ttf.meta
+|   |   |       Roboto-Bold - AFL.txt
+|   |   |       Roboto-Bold - AFL.txt.meta
+|   |   |       Roboto-Bold - License.txt
+|   |   |       Roboto-Bold - License.txt.meta
+|   |   |       Roboto-Bold.ttf
+|   |   |       Roboto-Bold.ttf.meta
+|   |   |       Unity - OFL.txt
+|   |   |       Unity - OFL.txt.meta
+|   |   |       Unity.ttf
+|   |   |       Unity.ttf.meta
+|   |   |       
+|   |   +---Materials
+|   |   |       Crate - Surface Shader Scene.mat
+|   |   |       Crate - Surface Shader Scene.mat.meta
+|   |   |       Crate - URP.mat
+|   |   |       Crate - URP.mat.meta
+|   |   |       Ground - Logo Scene.mat
+|   |   |       Ground - Logo Scene.mat.meta
+|   |   |       Ground - Surface Shader Scene.mat
+|   |   |       Ground - Surface Shader Scene.mat.meta
+|   |   |       Ground - URP.mat
+|   |   |       Ground - URP.mat.meta
+|   |   |       Small Crate_diffuse.mat
+|   |   |       Small Crate_diffuse.mat.meta
+|   |   |       
+|   |   +---Prefabs
+|   |   |       Text Popup.prefab
+|   |   |       Text Popup.prefab.meta
+|   |   |       TextMeshPro - Prefab 1.prefab
+|   |   |       TextMeshPro - Prefab 1.prefab.meta
+|   |   |       TextMeshPro - Prefab 2.prefab
+|   |   |       TextMeshPro - Prefab 2.prefab.meta
+|   |   |       
+|   |   +---Resources
+|   |   |   |   Color Gradient Presets.meta
+|   |   |   |   Fonts & Materials.meta
+|   |   |   |   Sprite Assets.meta
+|   |   |   |   
+|   |   |   +---Color Gradient Presets
+|   |   |   |       Blue to Purple - Vertical.asset
+|   |   |   |       Blue to Purple - Vertical.asset.meta
+|   |   |   |       Dark to Light Green - Vertical.asset
+|   |   |   |       Dark to Light Green - Vertical.asset.meta
+|   |   |   |       Light to Dark Green - Vertical.asset
+|   |   |   |       Light to Dark Green - Vertical.asset.meta
+|   |   |   |       Yellow to Orange - Vertical.asset
+|   |   |   |       Yellow to Orange - Vertical.asset.meta
+|   |   |   |       
+|   |   |   +---Fonts & Materials
+|   |   |   |       Anton SDF - Drop Shadow.mat
+|   |   |   |       Anton SDF - Drop Shadow.mat.meta
+|   |   |   |       Anton SDF - Outline.mat
+|   |   |   |       Anton SDF - Outline.mat.meta
+|   |   |   |       Anton SDF - Sunny Days.mat
+|   |   |   |       Anton SDF - Sunny Days.mat.meta
+|   |   |   |       Anton SDF.asset
+|   |   |   |       Anton SDF.asset.meta
+|   |   |   |       Bangers SDF - Drop Shadow - 2 Pass.mat
+|   |   |   |       Bangers SDF - Drop Shadow - 2 Pass.mat.meta
+|   |   |   |       Bangers SDF - Drop Shadow.mat
+|   |   |   |       Bangers SDF - Drop Shadow.mat.meta
+|   |   |   |       Bangers SDF - Outline.mat
+|   |   |   |       Bangers SDF - Outline.mat.meta
+|   |   |   |       Bangers SDF Glow.mat
+|   |   |   |       Bangers SDF Glow.mat.meta
+|   |   |   |       Bangers SDF Logo - URP.mat
+|   |   |   |       Bangers SDF Logo - URP.mat.meta
+|   |   |   |       Bangers SDF Logo.mat
+|   |   |   |       Bangers SDF Logo.mat.meta
+|   |   |   |       Bangers SDF.asset
+|   |   |   |       Bangers SDF.asset.meta
+|   |   |   |       Electronic Highway Sign SDF.asset
+|   |   |   |       Electronic Highway Sign SDF.asset.meta
+|   |   |   |       LiberationSans SDF - Metalic Green.mat
+|   |   |   |       LiberationSans SDF - Metalic Green.mat.meta
+|   |   |   |       LiberationSans SDF - Overlay.mat
+|   |   |   |       LiberationSans SDF - Overlay.mat.meta
+|   |   |   |       LiberationSans SDF - Soft Mask.mat
+|   |   |   |       LiberationSans SDF - Soft Mask.mat.meta
+|   |   |   |       Oswald Bold SDF.asset
+|   |   |   |       Oswald Bold SDF.asset.meta
+|   |   |   |       Roboto-Bold SDF - Drop Shadow.mat
+|   |   |   |       Roboto-Bold SDF - Drop Shadow.mat.meta
+|   |   |   |       Roboto-Bold SDF - HDRP Unlit.mat
+|   |   |   |       Roboto-Bold SDF - HDRP Unlit.mat.meta
+|   |   |   |       Roboto-Bold SDF - Surface.mat
+|   |   |   |       Roboto-Bold SDF - Surface.mat.meta
+|   |   |   |       Roboto-Bold SDF - URP.mat
+|   |   |   |       Roboto-Bold SDF - URP.mat.meta
+|   |   |   |       Roboto-Bold SDF.asset
+|   |   |   |       Roboto-Bold SDF.asset.meta
+|   |   |   |       Unity SDF - HDRP LIT - Bloom.mat
+|   |   |   |       Unity SDF - HDRP LIT - Bloom.mat.meta
+|   |   |   |       Unity SDF - HDRP LIT - Outline.mat
+|   |   |   |       Unity SDF - HDRP LIT - Outline.mat.meta
+|   |   |   |       Unity SDF.asset
+|   |   |   |       Unity SDF.asset.meta
+|   |   |   |       
+|   |   |   \---Sprite Assets
+|   |   |           Default Sprite Asset.asset
+|   |   |           Default Sprite Asset.asset.meta
+|   |   |           DropCap Numbers.asset
+|   |   |           DropCap Numbers.asset.meta
+|   |   |           
+|   |   +---Scenes
+|   |   |   |   01-  Single Line TextMesh Pro.unity
+|   |   |   |   01-  Single Line TextMesh Pro.unity.meta
+|   |   |   |   02 - Multi-line TextMesh Pro.unity
+|   |   |   |   02 - Multi-line TextMesh Pro.unity.meta
+|   |   |   |   03 - Line Justification.unity
+|   |   |   |   03 - Line Justification.unity.meta
+|   |   |   |   04 - Word Wrapping.unity
+|   |   |   |   04 - Word Wrapping.unity.meta
+|   |   |   |   05 - Style Tags.unity
+|   |   |   |   05 - Style Tags.unity.meta
+|   |   |   |   06 - Extra Rich Text Examples.unity
+|   |   |   |   06 - Extra Rich Text Examples.unity.meta
+|   |   |   |   07 - Superscript & Subscript Example.unity
+|   |   |   |   07 - Superscript & Subscript Example.unity.meta
+|   |   |   |   08 - Improved Text Alignment.unity
+|   |   |   |   08 - Improved Text Alignment.unity.meta
+|   |   |   |   09 - Margin Tag Example.unity
+|   |   |   |   09 - Margin Tag Example.unity.meta
+|   |   |   |   10 - Bullets & Numbered List Example.unity
+|   |   |   |   10 - Bullets & Numbered List Example.unity.meta
+|   |   |   |   11 - The Style Tag.unity
+|   |   |   |   11 - The Style Tag.unity.meta
+|   |   |   |   12 - Link Example.unity
+|   |   |   |   12 - Link Example.unity.meta
+|   |   |   |   12a - Text Interactions.unity
+|   |   |   |   12a - Text Interactions.unity.meta
+|   |   |   |   13 - Soft Hyphenation.unity
+|   |   |   |   13 - Soft Hyphenation.unity.meta
+|   |   |   |   14 - Multi Font & Sprites.unity
+|   |   |   |   14 - Multi Font & Sprites.unity.meta
+|   |   |   |   15 - Inline Graphics & Sprites.unity
+|   |   |   |   15 - Inline Graphics & Sprites.unity.meta
+|   |   |   |   16 - Linked text overflow mode example.unity
+|   |   |   |   16 - Linked text overflow mode example.unity.meta
+|   |   |   |   17 - Old Computer Terminal.unity
+|   |   |   |   17 - Old Computer Terminal.unity.meta
+|   |   |   |   18 - ScrollRect & Masking & Layout.unity
+|   |   |   |   18 - ScrollRect & Masking & Layout.unity.meta
+|   |   |   |   19 - Masking Texture & Soft Mask.unity
+|   |   |   |   19 - Masking Texture & Soft Mask.unity.meta
+|   |   |   |   20 - Input Field with Scrollbar.unity
+|   |   |   |   20 - Input Field with Scrollbar.unity.meta
+|   |   |   |   21 - Script Example.unity
+|   |   |   |   21 - Script Example.unity.meta
+|   |   |   |   22 - Basic Scripting Example.unity
+|   |   |   |   22 - Basic Scripting Example.unity.meta
+|   |   |   |   23 - Animating Vertex Attributes.unity
+|   |   |   |   23 - Animating Vertex Attributes.unity.meta
+|   |   |   |   24 - Surface Shader Example URP.unity
+|   |   |   |   24 - Surface Shader Example URP.unity.meta
+|   |   |   |   24 - Surface Shader Example.unity
+|   |   |   |   24 - Surface Shader Example.unity.meta
+|   |   |   |   25 - Sunny Days Example.unity
+|   |   |   |   25 - Sunny Days Example.unity.meta
+|   |   |   |   26 - Dropdown Placeholder Example.unity
+|   |   |   |   26 - Dropdown Placeholder Example.unity.meta
+|   |   |   |   27 - Double Pass Shader Example.unity
+|   |   |   |   27 - Double Pass Shader Example.unity.meta
+|   |   |   |   28 - HDRP Shader Example.meta
+|   |   |   |   28 - HDRP Shader Example.unity
+|   |   |   |   28 - HDRP Shader Example.unity.meta
+|   |   |   |   Benchmark (Floating Text).unity
+|   |   |   |   Benchmark (Floating Text).unity.meta
+|   |   |   |   
+|   |   |   \---28 - HDRP Shader Example
+|   |   |           Sky and Fog Volume Profile.asset
+|   |   |           Sky and Fog Volume Profile.asset.meta
+|   |   |           
+|   |   +---Scripts
+|   |   |       Benchmark01.cs
+|   |   |       Benchmark01.cs.meta
+|   |   |       Benchmark01_UGUI.cs
+|   |   |       Benchmark01_UGUI.cs.meta
+|   |   |       Benchmark02.cs
+|   |   |       Benchmark02.cs.meta
+|   |   |       Benchmark03.cs
+|   |   |       Benchmark03.cs.meta
+|   |   |       Benchmark04.cs
+|   |   |       Benchmark04.cs.meta
+|   |   |       CameraController.cs
+|   |   |       CameraController.cs.meta
+|   |   |       ChatController.cs
+|   |   |       ChatController.cs.meta
+|   |   |       DropdownSample.cs
+|   |   |       DropdownSample.cs.meta
+|   |   |       EnvMapAnimator.cs
+|   |   |       EnvMapAnimator.cs.meta
+|   |   |       ObjectSpin.cs
+|   |   |       ObjectSpin.cs.meta
+|   |   |       ShaderPropAnimator.cs
+|   |   |       ShaderPropAnimator.cs.meta
+|   |   |       SimpleScript.cs
+|   |   |       SimpleScript.cs.meta
+|   |   |       SkewTextExample.cs
+|   |   |       SkewTextExample.cs.meta
+|   |   |       TeleType.cs
+|   |   |       TeleType.cs.meta
+|   |   |       TextConsoleSimulator.cs
+|   |   |       TextConsoleSimulator.cs.meta
+|   |   |       TextMeshProFloatingText.cs
+|   |   |       TextMeshProFloatingText.cs.meta
+|   |   |       TextMeshSpawner.cs
+|   |   |       TextMeshSpawner.cs.meta
+|   |   |       TMPro_InstructionOverlay.cs
+|   |   |       TMPro_InstructionOverlay.cs.meta
+|   |   |       TMP_DigitValidator.cs
+|   |   |       TMP_DigitValidator.cs.meta
+|   |   |       TMP_ExampleScript_01.cs
+|   |   |       TMP_ExampleScript_01.cs.meta
+|   |   |       TMP_FrameRateCounter.cs
+|   |   |       TMP_FrameRateCounter.cs.meta
+|   |   |       TMP_PhoneNumberValidator.cs
+|   |   |       TMP_PhoneNumberValidator.cs.meta
+|   |   |       TMP_TextEventCheck.cs
+|   |   |       TMP_TextEventCheck.cs.meta
+|   |   |       TMP_TextEventHandler.cs
+|   |   |       TMP_TextEventHandler.cs.meta
+|   |   |       TMP_TextInfoDebugTool.cs
+|   |   |       TMP_TextInfoDebugTool.cs.meta
+|   |   |       TMP_TextSelector_A.cs
+|   |   |       TMP_TextSelector_A.cs.meta
+|   |   |       TMP_TextSelector_B.cs
+|   |   |       TMP_TextSelector_B.cs.meta
+|   |   |       TMP_UiFrameRateCounter.cs
+|   |   |       TMP_UiFrameRateCounter.cs.meta
+|   |   |       VertexColorCycler.cs
+|   |   |       VertexColorCycler.cs.meta
+|   |   |       VertexJitter.cs
+|   |   |       VertexJitter.cs.meta
+|   |   |       VertexShakeA.cs
+|   |   |       VertexShakeA.cs.meta
+|   |   |       VertexShakeB.cs
+|   |   |       VertexShakeB.cs.meta
+|   |   |       VertexZoom.cs
+|   |   |       VertexZoom.cs.meta
+|   |   |       WarpTextExample.cs
+|   |   |       WarpTextExample.cs.meta
+|   |   |       
+|   |   +---Sprites
+|   |   |       Default Sprites.png
+|   |   |       Default Sprites.png.meta
+|   |   |       DropCap Numbers.psd
+|   |   |       DropCap Numbers.psd.meta
+|   |   |       
+|   |   \---Textures
+|   |           Brushed Metal 3.jpg
+|   |           Brushed Metal 3.jpg.meta
+|   |           Floor Cement.jpg
+|   |           Floor Cement.jpg.meta
+|   |           Floor Tiles 1 - diffuse.jpg
+|   |           Floor Tiles 1 - diffuse.jpg.meta
+|   |           Fruit Jelly (B&W).jpg
+|   |           Fruit Jelly (B&W).jpg.meta
+|   |           Gradient Diagonal (Color).jpg
+|   |           Gradient Diagonal (Color).jpg.meta
+|   |           Gradient Horizontal (Color).jpg
+|   |           Gradient Horizontal (Color).jpg.meta
+|   |           Gradient Vertical (Color).jpg
+|   |           Gradient Vertical (Color).jpg.meta
+|   |           Mask Zig-n-Zag.psd
+|   |           Mask Zig-n-Zag.psd.meta
+|   |           Small Crate_diffuse.jpg
+|   |           Small Crate_diffuse.jpg.meta
+|   |           Small Crate_normal.jpg
+|   |           Small Crate_normal.jpg.meta
+|   |           Sunny Days - Seamless.jpg
+|   |           Sunny Days - Seamless.jpg.meta
+|   |           Text Overflow - Linked Text Image 1.png
+|   |           Text Overflow - Linked Text Image 1.png.meta
+|   |           Text Overflow - Linked Text UI Screenshot.png
+|   |           Text Overflow - Linked Text UI Screenshot.png.meta
+|   |           Wipe Pattern - Circle.psd
+|   |           Wipe Pattern - Circle.psd.meta
+|   |           Wipe Pattern - Diagonal.psd
+|   |           Wipe Pattern - Diagonal.psd.meta
+|   |           Wipe Pattern - Radial Double.psd
+|   |           Wipe Pattern - Radial Double.psd.meta
+|   |           Wipe Pattern - Radial Quad.psd
+|   |           Wipe Pattern - Radial Quad.psd.meta
+|   |           
+|   +---Fonts
+|   |       LiberationSans - OFL.txt
+|   |       LiberationSans - OFL.txt.meta
+|   |       LiberationSans.ttf
+|   |       LiberationSans.ttf.meta
+|   |       
+|   +---Resources
+|   |   |   Fonts & Materials.meta
+|   |   |   LineBreaking Following Characters.txt
+|   |   |   LineBreaking Following Characters.txt.meta
+|   |   |   LineBreaking Leading Characters.txt
+|   |   |   LineBreaking Leading Characters.txt.meta
+|   |   |   Style Sheets.meta
+|   |   |   TMP Settings.asset
+|   |   |   TMP Settings.asset.meta
+|   |   |   
+|   |   +---Fonts & Materials
+|   |   |       LiberationSans SDF - Drop Shadow.mat
+|   |   |       LiberationSans SDF - Drop Shadow.mat.meta
+|   |   |       LiberationSans SDF - Fallback.asset
+|   |   |       LiberationSans SDF - Fallback.asset.meta
+|   |   |       LiberationSans SDF - Outline.mat
+|   |   |       LiberationSans SDF - Outline.mat.meta
+|   |   |       LiberationSans SDF.asset
+|   |   |       LiberationSans SDF.asset.meta
+|   |   |       
+|   |   \---Style Sheets
+|   |           Default Style Sheet.asset
+|   |           Default Style Sheet.asset.meta
+|   |           
+|   \---Shaders
+|           SDFFunctions.hlsl
+|           SDFFunctions.hlsl.meta
+|           TMPro.cginc
+|           TMPro.cginc.meta
+|           TMPro_Mobile.cginc
+|           TMPro_Mobile.cginc.meta
+|           TMPro_Properties.cginc
+|           TMPro_Properties.cginc.meta
+|           TMPro_Surface.cginc
+|           TMPro_Surface.cginc.meta
+|           TMP_Bitmap-Custom-Atlas.shader
+|           TMP_Bitmap-Custom-Atlas.shader.meta
+|           TMP_Bitmap-Mobile.shader
+|           TMP_Bitmap-Mobile.shader.meta
+|           TMP_Bitmap.shader
+|           TMP_Bitmap.shader.meta
+|           TMP_SDF Overlay.shader
+|           TMP_SDF Overlay.shader.meta
+|           TMP_SDF SpaceWarp.shader
+|           TMP_SDF SpaceWarp.shader.meta
+|           TMP_SDF SSD SpaceWarp.shader
+|           TMP_SDF SSD SpaceWarp.shader.meta
+|           TMP_SDF SSD.shader
+|           TMP_SDF SSD.shader.meta
+|           TMP_SDF-HDRP LIT.shadergraph
+|           TMP_SDF-HDRP LIT.shadergraph.meta
+|           TMP_SDF-HDRP UNLIT.shadergraph
+|           TMP_SDF-HDRP UNLIT.shadergraph.meta
+|           TMP_SDF-Mobile Masking.shader
+|           TMP_SDF-Mobile Masking.shader.meta
+|           TMP_SDF-Mobile Overlay.shader
+|           TMP_SDF-Mobile Overlay.shader.meta
+|           TMP_SDF-Mobile SpaceWarp.shader
+|           TMP_SDF-Mobile SpaceWarp.shader.meta
+|           TMP_SDF-Mobile SSD SpaceWarp.shader
+|           TMP_SDF-Mobile SSD SpaceWarp.shader.meta
+|           TMP_SDF-Mobile SSD.shader
+|           TMP_SDF-Mobile SSD.shader.meta
+|           TMP_SDF-Mobile-2-Pass.shader
+|           TMP_SDF-Mobile-2-Pass.shader.meta
+|           TMP_SDF-Mobile.shader
+|           TMP_SDF-Mobile.shader.meta
+|           TMP_SDF-Surface-Mobile.shader
+|           TMP_SDF-Surface-Mobile.shader.meta
+|           TMP_SDF-Surface.shader
+|           TMP_SDF-Surface.shader.meta
+|           TMP_SDF-URP Lit.shadergraph
+|           TMP_SDF-URP Lit.shadergraph.meta
+|           TMP_SDF-URP Unlit.shadergraph
+|           TMP_SDF-URP Unlit.shadergraph.meta
+|           TMP_SDF.shader
+|           TMP_SDF.shader.meta
+|           TMP_Sprite.shader
+|           TMP_Sprite.shader.meta
+|           
+\---_Project
+    |   Art.meta
+    |   Audio.meta
+    |   Data.meta
+    |   Prefabs.meta
+    |   Scenes.meta
+    |   Scripts.meta
+    |   UI.meta
+    |   
+    +---Art
+    |   |   Fonts.meta
+    |   |   Materials.meta
+    |   |   Models.meta
+    |   |   Textures.meta
+    |   |   UI.meta
+    |   |   VFX.meta
+    |   |   
+    |   +---Fonts
+    |   |       Montserrat-Bold SDF.asset
+    |   |       Montserrat-Bold SDF.asset.meta
+    |   |       Montserrat-Bold.ttf
+    |   |       Montserrat-Bold.ttf.meta
+    |   |       Montserrat-ExtraBold SDF.asset
+    |   |       Montserrat-ExtraBold SDF.asset.meta
+    |   |       Montserrat-ExtraBold.ttf
+    |   |       Montserrat-ExtraBold.ttf.meta
+    |   |       Montserrat-Medium SDF.asset
+    |   |       Montserrat-Medium SDF.asset.meta
+    |   |       Montserrat-Medium.ttf
+    |   |       Montserrat-Medium.ttf.meta
+    |   |       Montserrat-Regular SDF.asset
+    |   |       Montserrat-Regular SDF.asset.meta
+    |   |       Montserrat-Regular.ttf
+    |   |       Montserrat-Regular.ttf.meta
+    |   |       Montserrat-SemiBold SDF.asset
+    |   |       Montserrat-SemiBold SDF.asset.meta
+    |   |       Montserrat-SemiBold.ttf
+    |   |       Montserrat-SemiBold.ttf.meta
+    |   |       
+    |   +---Materials
+    |   |       Mat_Bumi.mat
+    |   |       Mat_Bumi.mat.meta
+    |   |       Mat_Bumi_Atmosphere.mat
+    |   |       Mat_Bumi_Atmosphere.mat.meta
+    |   |       Mat_CincinSaturnus.mat
+    |   |       Mat_CincinSaturnus.mat.meta
+    |   |       Mat_Matahari.mat
+    |   |       Mat_Matahari.mat.meta
+    |   |       Mat_Merkurius.mat
+    |   |       Mat_Merkurius.mat.meta
+    |   |       Mat_Neptunus.mat
+    |   |       Mat_Neptunus.mat.meta
+    |   |       Mat_Saturnus.mat
+    |   |       Mat_Saturnus.mat.meta
+    |   |       Mat_Uranus.mat
+    |   |       Mat_Uranus.mat.meta
+    |   |       Mat_Venus_Atmosphere.mat
+    |   |       Mat_Venus_Atmosphere.mat.meta
+    |   |       Mat_Venus_Surface.mat
+    |   |       Mat_Venus_Surface.mat.meta
+    |   |       
+    |   +---Models
+    |   |       Cincin_Saturnus.obj
+    |   |       Cincin_Saturnus.obj.meta
+    |   |       SmoothSphere.fbx
+    |   |       SmoothSphere.fbx.meta
+    |   |       Sun.fbx
+    |   |       Sun.fbx.meta
+    |   |       
+    |   +---Textures
+    |   |   |   External.meta
+    |   |   |   Marker.meta
+    |   |   |   Planets.meta
+    |   |   |   Sun.meta
+    |   |   |   
+    |   |   +---External
+    |   |   +---Marker
+    |   |   |       buku_test.jpeg
+    |   |   |       buku_test.jpeg.meta
+    |   |   |       
+    |   |   +---Planets
+    |   |   |       Cincin_Saturnus.png
+    |   |   |       Cincin_Saturnus.png.meta
+    |   |   |       Earth_Cloud_tex.jpg
+    |   |   |       Earth_Cloud_tex.jpg.meta
+    |   |   |       Earth_Day_tex.jpg
+    |   |   |       Earth_Day_tex.jpg.meta
+    |   |   |       Earth_Normal_tex.tif
+    |   |   |       Earth_Normal_tex.tif.meta
+    |   |   |       Merkurius_tex.jpg
+    |   |   |       Merkurius_tex.jpg.meta
+    |   |   |       Neptunus_tex.jpg
+    |   |   |       Neptunus_tex.jpg.meta
+    |   |   |       Saturnus_tex.jpg
+    |   |   |       Saturnus_tex.jpg.meta
+    |   |   |       Uranus_tex.jpg
+    |   |   |       Uranus_tex.jpg.meta
+    |   |   |       Venus_Normal.jpg
+    |   |   |       Venus_Normal.jpg.meta
+    |   |   |       Venus_tex.jpg
+    |   |   |       Venus_tex.jpg.meta
+    |   |   |       
+    |   |   \---Sun
+    |   |           Sun_tex.png
+    |   |           Sun_tex.png.meta
+    |   |           
+    |   +---UI
+    |   |       kamera-ar-detected.png
+    |   |       kamera-ar-detected.png.meta
+    |   |       UI_AR_Detected.png
+    |   |       UI_AR_Detected.png.meta
+    |   |       UI_AR_Scan.png
+    |   |       UI_AR_Scan.png.meta
+    |   |       UI_MainMenu.png
+    |   |       UI_MainMenu.png.meta
+    |   |       UI_Panduan.png
+    |   |       UI_Panduan.png.meta
+    |   |       UI_Splash_Screen.png
+    |   |       UI_Splash_Screen.png.meta
+    |   |       
+    |   \---VFX
+    |           Volume_AR.asset
+    |           Volume_AR.asset.meta
+    |           
+    +---Audio
+    |   |   Narration.meta
+    |   |   
+    |   \---Narration
+    |       |   Bumi_Narasi.wav
+    |       |   Bumi_Narasi.wav.meta
+    |       |   External.meta
+    |       |   
+    |       \---External
+    +---Data
+    |       BodyData_Bumi.asset
+    |       BodyData_Bumi.asset.meta
+    |       BodyData_Matahari.asset
+    |       BodyData_Matahari.asset.meta
+    |       BodyData_Merkurius.asset
+    |       BodyData_Merkurius.asset.meta
+    |       BodyData_Neptunus.asset
+    |       BodyData_Neptunus.asset.meta
+    |       BodyData_Saturnus.asset
+    |       BodyData_Saturnus.asset.meta
+    |       BodyData_Uranus.asset
+    |       BodyData_Uranus.asset.meta
+    |       BodyData_Venus.asset
+    |       BodyData_Venus.asset.meta
+    |       
+    +---Prefabs
+    |       PlanetBase.prefab
+    |       PlanetBase.prefab.meta
+    |       Planet_Bumi.prefab
+    |       Planet_Bumi.prefab.meta
+    |       Planet_Matahari.prefab
+    |       Planet_Matahari.prefab.meta
+    |       Planet_Merkurius.prefab
+    |       Planet_Merkurius.prefab.meta
+    |       Planet_Neptunus.prefab
+    |       Planet_Neptunus.prefab.meta
+    |       Planet_Saturnus.prefab
+    |       Planet_Saturnus.prefab.meta
+    |       Planet_Uranus.prefab
+    |       Planet_Uranus.prefab.meta
+    |       Planet_Venus.prefab
+    |       Planet_Venus.prefab.meta
+    |       
+    +---Scenes
+    |       00_Splash.unity
+    |       00_Splash.unity.meta
+    |       01_MainMenu.unity
+    |       01_MainMenu.unity.meta
+    |       02_AR.unity
+    |       02_AR.unity.meta
+    |       03_Panduan.unity
+    |       03_Panduan.unity.meta
+    |       04_Tentang.unity
+    |       04_Tentang.unity.meta
+    |       cobacoba.unity
+    |       cobacoba.unity.meta
+    |       Z_RenderStudio.unity
+    |       Z_RenderStudio.unity.meta
+    |       
+    +---Scripts
+    |   |   AR.meta
+    |   |   BodyData.cs
+    |   |   BodyData.cs.meta
+    |   |   PlanetInfo.cs
+    |   |   PlanetInfo.cs.meta
+    |   |   Rotator.cs
+    |   |   Rotator.cs.meta
+    |   |   SplashManager.cs
+    |   |   SplashManager.cs.meta
+    |   |   StudioCapture.cs
+    |   |   StudioCapture.cs.meta
+    |   |   UI.meta
+    |   |   
+    |   +---AR
+    |   |       MarkerHandler.cs
+    |   |       MarkerHandler.cs.meta
+    |   |       
+    |   \---UI
+    |           SceneLoader.cs
+    |           SceneLoader.cs.meta
+    |           UIManager.cs
+    |           UIManager.cs.meta
+    |           
+    \---UI
+        |   Fonts.meta
+        |   Sprites.meta
+        |   
+        +---Fonts
+        |   |   External.meta
+        |   |   
+        |   \---External
+        \---Sprites
