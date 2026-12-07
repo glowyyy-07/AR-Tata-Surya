@@ -56,6 +56,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4033926070314477034}
   - component: {fileID: 5316470958360031714}
+  - component: {fileID: 2955169367978216807}
   m_Layer: 0
   m_Name: Model
   m_TagString: Untagged
@@ -94,6 +95,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RotasiMatahari
   kecepatanPutar: 15
   sumbu: {x: 0, y: -1, z: 0}
+--- !u!114 &2955169367978216807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1213683569148053880}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4ba98d8500bf004390994d3bcf8abe0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TouchRotatePlanet
+  kecepatanGeser: 0.3
+  kecepatanKembali: 5
+  sedangDijeda: 0
 --- !u!1 &6899063335342271716
 GameObject:
   m_ObjectHideFlags: 0

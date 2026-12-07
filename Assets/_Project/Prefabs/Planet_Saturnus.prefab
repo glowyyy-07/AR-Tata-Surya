@@ -94,13 +94,36 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3799497031805701407, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7375987923720379704}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2494388005242840704, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4448375168217594672}
   m_SourcePrefab: {fileID: 100100000, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
 --- !u!4 &7816887207036290554 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3799497031805701407, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
   m_PrefabInstance: {fileID: 6395585449252849893}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &8817053804674494053 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2494388005242840704, guid: cd85f2d5c289c1546aeea86fe855b364, type: 3}
+  m_PrefabInstance: {fileID: 6395585449252849893}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4448375168217594672
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8817053804674494053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4ba98d8500bf004390994d3bcf8abe0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TouchRotatePlanet
+  kecepatanGeser: 0.3
+  kecepatanKembali: 5
+  sedangDijeda: 0
 --- !u!1001 &7049959235925441235
 PrefabInstance:
   m_ObjectHideFlags: 0
